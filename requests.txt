@@ -1,0 +1,6 @@
+requests
+httpx
+user_agent
+colorama
+python-dotenv
+brotli
